@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Feedback - Voltcon Solar</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="logo">
+      <span class="logo-sun">☀</span>
+      <span class="logo-text">Voltcon <span class="logo-solar">Solar</span></span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="feedback.html" class="active">Feedback</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">&#9776;</div>
+  </div>
+</nav>
+
+<section class="page-hero">
+  <h1>Customer Feedback</h1>
+  <p>Your feedback helps us improve our products and services. Please take a moment to rate your experience with Voltcon Solar.</p>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="feedback-form-box">
+      <h2>Voltcon Solar — Customer Satisfaction Survey</h2>
+      <p class="subtitle">Please rate us on the following parameters. Your honest feedback is highly valuable to us.</p>
+
+      <form id="feedbackForm" onsubmit="handleFeedbackForm(event)">
+
+        <!-- Q1 -->
+        <div class="feedback-question">
+          <p>1. Response of our team to your queries and enquiries?</p>
+          <div class="rating-options">
+            <div class="rating-option"><input type="radio" name="q1" id="q1e" value="Excellent"><label for="q1e">Excellent</label></div>
+            <div class="rating-option"><input type="radio" name="q1" id="q1g" value="Good"><label for="q1g">Good</label></div>
+            <div class="rating-option"><input type="radio" name="q1" id="q1s" value="Satisfactory"><label for="q1s">Satisfactory</label></div>
+            <div class="rating-option"><input type="radio" name="q1" id="q1n" value="Needs Improvement"><label for="q1n">Needs Improvement</label></div>
+            <div class="rating-option"><input type="radio" name="q1" id="q1p" value="Poor"><label for="q1p">Poor</label></div>
+          </div>
+        </div>
+
+        <!-- Q2 -->
+        <div class="feedback-question">
+          <p>2. Technical and commercial competency of our Sales Team?</p>
+          <div class="rating-options">
+            <div class="rating-option"><input type="radio" name="q2" id="q2e" value="Excellent"><label for="q2e">Excellent</label></div>
+            <div class="rating-option"><input type="radio" name="q2" id="q2g" value="Good"><label for="q2g">Good</label></div>
+            <div class="rating-option"><input type="radio" name="q2" id="q2s" value="Satisfactory"><label for="q2s">Satisfactory</label></div>
+            <div class="rating-option"><input type="radio" name="q2" id="q2n" value="Needs Improvement"><label for="q2n">Needs Improvement</label></div>
+            <div class="rating-option"><input type="radio" name="q2" id="q2p" value="Poor"><label for="q2p">Poor</label></div>
+          </div>
+        </div>
+
+        <!-- Q3 -->
+        <div class="feedback-question">
+          <p>3. Quality of products and documentation offered?</p>
+          <div class="rating-options">
+            <div class="rating-option"><input type="radio" name="q3" id="q3e" value="Excellent"><label for="q3e">Excellent</label></div>
+            <div class="rating-option"><input type="radio" name="q3" id="q3g" value="Good"><label for="q3g">Good</label></div>
+            <div class="rating-option"><input type="radio" name="q3" id="q3s" value="Satisfactory"><label for="q3s">Satisfactory</label></div>
+            <div class="rating-option"><input type="radio" name="q3" id="q3n" value="Needs Improvement"><label for="q3n">Needs Improvement</label></div>
+            <div class="rating-option"><input type="radio" name="q3" id="q3p" value="Poor"><label for="q3p">Poor</label></div>
+          </div>
+        </div>
+
+        <!-- Q4 -->
+        <div class="feedback-question">
+          <p>4. Support provided during technical and commercial evaluation of offer?</p>
+          <div class="rating-options">
+            <div class="rating-option"><input type="radio" name="q4" id="q4e" value="Excellent"><label for="q4e">Excellent</label></div>
+            <div class="rating-option"><input type="radio" name="q4" id="q4g" value="Good"><label for="q4g">Good</label></div>
+            <div class="rating-option"><input type="radio" name="q4" id="q4s" value="Satisfactory"><label for="q4s">Satisfactory</label></div>
+            <div class="rating-option"><input type="radio" name="q4" id="q4n" value="Needs Improvement"><label for="q4n">Needs Improvement</label></div>
+            <div class="rating-option"><input type="radio" name="q4" id="q4p" value="Poor"><label for="q4p">Poor</label></div>
+          </div>
+        </div>
+
+        <!-- Q5 -->
+        <div class="feedback-question">
+          <p>5. Speed of order acceptance process and documentation?</p>
+          <div class="rating-options">
+            <div class="rating-option"><input type="radio" name="q5" id="q5e" value="Excellent"><label for="q5e">Excellent</label></div>
+            <div class="rating-option"><input type="radio" name="q5" id="q5g" value="Good"><label for="q5g">Good</label></div>
+            <div class="rating-option"><input type="radio" name="q5" id="q5s" value="Satisfactory"><label for="q5s">Satisfactory</label></div>
+            <div class="rating-option"><input type="radio" name="q5" id="q5n" value="Needs Improvement"><label for="q5n">Needs Improvement</label></div>
+            <div class="rating-option"><input type="radio" name="q5" id="q5p" value="Poor"><label for="q5p">Poor</label></div>
+          </div>
+        </div>
+
+        <!-- Q6 -->
+        <div class="feedback-question">
+          <p>6. Regular updates on execution status and timely delivery of Solar Panels?</p>
+          <div class="rating-options">
+            <div class="rating-option"><input type="radio" name="q6" id="q6e" value="Excellent"><label for="q6e">Excellent</label></div>
+            <div class="rating-option"><input type="radio" name="q6" id="q6g" value="Good"><label for="q6g">Good</label></div>
+            <div class="rating-option"><input type="radio" name="q6" id="q6s" value="Satisfactory"><label for="q6s">Satisfactory</label></div>
+            <div class="rating-option"><input type="radio" name="q6" id="q6n" value="Needs Improvement"><label for="q6n">Needs Improvement</label></div>
+            <div class="rating-option"><input type="radio" name="q6" id="q6p" value="Poor"><label for="q6p">Poor</label></div>
+          </div>
+        </div>
+
+        <!-- Q7 -->
+        <div class="feedback-question">
+          <p>7. Packing quality of Voltcon Solar Panels?</p>
+          <div class="rating-options">
+            <div class="rating-option"><input type="radio" name="q7" id="q7e" value="Excellent"><label for="q7e">Excellent</label></div>
+            <div class="rating-option"><input type="radio" name="q7" id="q7g" value="Good"><label for="q7g">Good</label></div>
+            <div class="rating-option"><input type="radio" name="q7" id="q7s" value="Satisfactory"><label for="q7s">Satisfactory</label></div>
+            <div class="rating-option"><input type="radio" name="q7" id="q7n" value="Needs Improvement"><label for="q7n">Needs Improvement</label></div>
+            <div class="rating-option"><input type="radio" name="q7" id="q7p" value="Poor"><label for="q7p">Poor</label></div>
+          </div>
+        </div>
+
+        <!-- Q8 -->
+        <div class="feedback-question">
+          <p>8. After sales support and resolution of problems and complaints?</p>
+          <div class="rating-options">
+            <div class="rating-option"><input type="radio" name="q8" id="q8e" value="Excellent"><label for="q8e">Excellent</label></div>
+            <div class="rating-option"><input type="radio" name="q8" id="q8g" value="Good"><label for="q8g">Good</label></div>
+            <div class="rating-option"><input type="radio" name="q8" id="q8s" value="Satisfactory"><label for="q8s">Satisfactory</label></div>
+            <div class="rating-option"><input type="radio" name="q8" id="q8n" value="Needs Improvement"><label for="q8n">Needs Improvement</label></div>
+            <div class="rating-option"><input type="radio" name="q8" id="q8p" value="Poor"><label for="q8p">Poor</label></div>
+          </div>
+        </div>
+
+        <!-- Q9 -->
+        <div class="feedback-question">
+          <p>9. Information given in Instruction Manuals and Guidelines provided with Voltcon modules?</p>
+          <div class="rating-options">
+            <div class="rating-option"><input type="radio" name="q9" id="q9e" value="Excellent"><label for="q9e">Excellent</label></div>
+            <div class="rating-option"><input type="radio" name="q9" id="q9g" value="Good"><label for="q9g">Good</label></div>
+            <div class="rating-option"><input type="radio" name="q9" id="q9s" value="Satisfactory"><label for="q9s">Satisfactory</label></div>
+            <div class="rating-option"><input type="radio" name="q9" id="q9n" value="Needs Improvement"><label for="q9n">Needs Improvement</label></div>
+            <div class="rating-option"><input type="radio" name="q9" id="q9p" value="Poor"><label for="q9p">Poor</label></div>
+          </div>
+        </div>
+
+        <!-- Q10 -->
+        <div class="feedback-question">
+          <p>10. Rate us for Price and cost of our product?</p>
+          <div class="rating-options">
+            <div class="rating-option"><input type="radio" name="q10" id="q10e" value="Excellent"><label for="q10e">Excellent</label></div>
+            <div class="rating-option"><input type="radio" name="q10" id="q10g" value="Good"><label for="q10g">Good</label></div>
+            <div class="rating-option"><input type="radio" name="q10" id="q10s" value="Satisfactory"><label for="q10s">Satisfactory</label></div>
+            <div class="rating-option"><input type="radio" name="q10" id="q10n" value="Needs Improvement"><label for="q10n">Needs Improvement</label></div>
+            <div class="rating-option"><input type="radio" name="q10" id="q10p" value="Poor"><label for="q10p">Poor</label></div>
+          </div>
+        </div>
+
+        <!-- Q11 -->
+        <div class="feedback-question">
+          <p>11. Information provided on our website?</p>
+          <div class="rating-options">
+            <div class="rating-option"><input type="radio" name="q11" id="q11e" value="Excellent"><label for="q11e">Excellent</label></div>
+            <div class="rating-option"><input type="radio" name="q11" id="q11g" value="Good"><label for="q11g">Good</label></div>
+            <div class="rating-option"><input type="radio" name="q11" id="q11s" value="Satisfactory"><label for="q11s">Satisfactory</label></div>
+            <div class="rating-option"><input type="radio" name="q11" id="q11n" value="Needs Improvement"><label for="q11n">Needs Improvement</label></div>
+            <div class="rating-option"><input type="radio" name="q11" id="q11p" value="Poor"><label for="q11p">Poor</label></div>
+          </div>
+        </div>
+
+        <!-- Q12 -->
+        <div class="feedback-question">
+          <p>12. Rate quality of Voltcon Modules in comparison with Solar modules of other manufacturers?</p>
+          <div class="rating-options">
+            <div class="rating-option"><input type="radio" name="q12" id="q12e" value="Excellent"><label for="q12e">Excellent</label></div>
+            <div class="rating-option"><input type="radio" name="q12" id="q12g" value="Good"><label for="q12g">Good</label></div>
+            <div class="rating-option"><input type="radio" name="q12" id="q12s" value="Satisfactory"><label for="q12s">Satisfactory</label></div>
+            <div class="rating-option"><input type="radio" name="q12" id="q12n" value="Needs Improvement"><label for="q12n">Needs Improvement</label></div>
+            <div class="rating-option"><input type="radio" name="q12" id="q12p" value="Poor"><label for="q12p">Poor</label></div>
+          </div>
+        </div>
+
+        <!-- Q13 -->
+        <div class="feedback-question">
+          <p>13. Aesthetics (Alignment, Colour, Design, Labeling, Finishing etc.)?</p>
+          <div class="rating-options">
+            <div class="rating-option"><input type="radio" name="q13" id="q13e" value="Excellent"><label for="q13e">Excellent</label></div>
+            <div class="rating-option"><input type="radio" name="q13" id="q13g" value="Good"><label for="q13g">Good</label></div>
+            <div class="rating-option"><input type="radio" name="q13" id="q13s" value="Satisfactory"><label for="q13s">Satisfactory</label></div>
+            <div class="rating-option"><input type="radio" name="q13" id="q13n" value="Needs Improvement"><label for="q13n">Needs Improvement</label></div>
+            <div class="rating-option"><input type="radio" name="q13" id="q13p" value="Poor"><label for="q13p">Poor</label></div>
+          </div>
+        </div>
+
+        <!-- Q14 -->
+        <div class="feedback-question">
+          <p>14. Mechanical Strength of the panels and structure?</p>
+          <div class="rating-options">
+            <div class="rating-option"><input type="radio" name="q14" id="q14e" value="Excellent"><label for="q14e">Excellent</label></div>
+            <div class="rating-option"><input type="radio" name="q14" id="q14g" value="Good"><label for="q14g">Good</label></div>
+            <div class="rating-option"><input type="radio" name="q14" id="q14s" value="Satisfactory"><label for="q14s">Satisfactory</label></div>
+            <div class="rating-option"><input type="radio" name="q14" id="q14n" value="Needs Improvement"><label for="q14n">Needs Improvement</label></div>
+            <div class="rating-option"><input type="radio" name="q14" id="q14p" value="Poor"><label for="q14p">Poor</label></div>
+          </div>
+        </div>
+
+        <!-- Q15 -->
+        <div class="feedback-question">
+          <p>15. Overall Performance of the product?</p>
+          <div class="rating-options">
+            <div class="rating-option"><input type="radio" name="q15" id="q15e" value="Excellent"><label for="q15e">Excellent</label></div>
+            <div class="rating-option"><input type="radio" name="q15" id="q15g" value="Good"><label for="q15g">Good</label></div>
+            <div class="rating-option"><input type="radio" name="q15" id="q15s" value="Satisfactory"><label for="q15s">Satisfactory</label></div>
+            <div class="rating-option"><input type="radio" name="q15" id="q15n" value="Needs Improvement"><label for="q15n">Needs Improvement</label></div>
+            <div class="rating-option"><input type="radio" name="q15" id="q15p" value="Poor"><label for="q15p">Poor</label></div>
+          </div>
+        </div>
+
+        <!-- FUTURE PURCHASE -->
+        <div class="feedback-question">
+          <p>Will you consider Voltcon Solar for your future requirement or project?</p>
+          <div class="yesno-options">
+            <div class="yesno-option">
+              <input type="radio" name="future" id="fYes" value="Yes">
+              <label for="fYes">✅ Yes, Definitely</label>
+            </div>
+            <div class="yesno-option">
+              <input type="radio" name="future" id="fNo" value="No">
+              <label for="fNo">❌ No</label>
+            </div>
+          </div>
+        </div>
+
+        <!-- ADDITIONAL FEEDBACK -->
+        <div class="form-group" style="margin-top:28px;">
+          <label for="fbComments">Additional Feedback / Comments (Optional)</label>
+          <textarea id="fbComments" name="fbComments" placeholder="Share your experience, suggestions, or any other comments..." style="min-height:100px;"></textarea>
+        </div>
+
+        <!-- CUSTOMER DETAILS -->
+        <div class="feedback-info-grid">
+          <div class="form-group">
+            <label for="fbName">Name of Person <span>*</span></label>
+            <input type="text" id="fbName" name="fbName" placeholder="Your full name" required />
+          </div>
+          <div class="form-group">
+            <label for="fbMobile">Mobile Number</label>
+            <input type="tel" id="fbMobile" name="fbMobile" placeholder="10-digit mobile" maxlength="10" />
+          </div>
+          <div class="form-group">
+            <label for="fbEmail">Email ID</label>
+            <input type="email" id="fbEmail" name="fbEmail" placeholder="your@email.com" />
+          </div>
+          <div class="form-group">
+            <label for="fbDesignation">Designation</label>
+            <input type="text" id="fbDesignation" name="fbDesignation" placeholder="Your designation" />
+          </div>
+          <div class="form-group">
+            <label for="fbLocation">Location</label>
+            <input type="text" id="fbLocation" name="fbLocation" placeholder="Your city / location" />
+          </div>
+          <div class="form-group">
+            <label for="fbDate">Date</label>
+            <input type="date" id="fbDate" name="fbDate" />
+          </div>
+        </div>
+
+        <button type="submit" class="form-submit">📩 Submit Feedback</button>
+        <div class="success-msg" id="feedbackSuccess">
+          ⭐ Thank you for your valuable feedback! We appreciate your time and will use it to improve our services.
+        </div>
+
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-col">
+      <h3>☀ Voltcon Solar</h3>
+      <p>Leading provider of solar energy solutions in Maharashtra.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="feedback.html">Feedback</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact Us</h4>
+      <p>📍 Nagpur, Maharashtra, India</p>
+      <p>📞 +91 98765 43210</p>
+      <p>✉ info@voltconsolar.com</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2024 Voltcon Solar. All rights reserved. | BCCA Project - RTM Nagpur University</p>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

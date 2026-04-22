@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Voltcon Solar - Solar Renewable Energy</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="logo">
+      <span class="logo-sun">☀</span>
+      <span class="logo-text">Voltcon <span class="logo-solar">Solar</span></span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="feedback.html">Feedback</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">&#9776;</div>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <h1>Solar Renewable Energy</h1>
+    <h2>A Solution for a Brighter Future</h2>
+    <p>Harness the power of the sun. Clean, sustainable, and affordable energy solutions for homes and businesses across India.</p>
+    <div class="hero-buttons">
+      <a href="products.html" class="btn btn-primary">Explore Products</a>
+      <a href="contact.html" class="btn btn-outline">Get Free Quote</a>
+    </div>
+  </div>
+  <div class="hero-stats">
+    <div class="stat-item">
+      <h3>500+</h3>
+      <p>Installations</p>
+    </div>
+    <div class="stat-item">
+      <h3>10 MW+</h3>
+      <p>Power Generated</p>
+    </div>
+    <div class="stat-item">
+      <h3>50000+</h3>
+      <p>Tons CO₂ Saved</p>
+    </div>
+    <div class="stat-item">
+      <h3>98%</h3>
+      <p>Customer Satisfaction</p>
+    </div>
+  </div>
+</section>
+
+<!-- WHY SOLAR SECTION -->
+<section class="why-solar section">
+  <div class="container">
+    <h2 class="section-title">Why Choose Solar Energy?</h2>
+    <p class="section-subtitle">Solar energy is the future — here is why thousands of families and businesses are switching</p>
+    <div class="cards-grid">
+      <div class="card">
+        <div class="card-icon">🌿</div>
+        <h3>Eco-Friendly</h3>
+        <p>Reduce carbon footprint and greenhouse gas emissions to fight climate change and protect our planet for future generations.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">💰</div>
+        <h3>Save Money</h3>
+        <p>Drastically cut electricity bills and earn returns on your investment. Solar panels pay for themselves in just 4–6 years.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">⚡</div>
+        <h3>Energy Independence</h3>
+        <p>Reduce reliance on grid power and fuel imports. Generate your own clean electricity at home or business premises.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🔋</div>
+        <h3>24/7 Reliability</h3>
+        <p>With advanced battery storage solutions, enjoy uninterrupted power supply even at night or on cloudy days.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🏘️</div>
+        <h3>Rural Empowerment</h3>
+        <p>Decentralized solar solutions bring electricity to remote and rural areas through rooftop solar and solar irrigation.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">📈</div>
+        <h3>Economic Growth</h3>
+        <p>Solar sector generates employment, fosters investment, and strengthens the renewable manufacturing ecosystem in India.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS OVERVIEW -->
+<section class="products-overview section bg-light">
+  <div class="container">
+    <h2 class="section-title">Our Solar Products</h2>
+    <p class="section-subtitle">High-quality components for a complete solar power system</p>
+    <div class="products-grid">
+      <div class="product-thumb" onclick="window.location='products.html'">
+        <div class="product-img solar-panel-img"></div>
+        <h3>Solar Panels</h3>
+        <p>Monocrystalline, Polycrystalline &amp; Bifacial panels</p>
+        <a href="products.html" class="btn-small">View Details →</a>
+      </div>
+      <div class="product-thumb" onclick="window.location='products.html'">
+        <div class="product-img inverter-img"></div>
+        <h3>Solar Inverters</h3>
+        <p>On-grid, Off-grid &amp; Hybrid inverters</p>
+        <a href="products.html" class="btn-small">View Details →</a>
+      </div>
+      <div class="product-thumb" onclick="window.location='products.html'">
+        <div class="product-img structure-img"></div>
+        <h3>Mounting Structures</h3>
+        <p>APL Apollo GI structures for rooftop &amp; ground mount</p>
+        <a href="products.html" class="btn-small">View Details →</a>
+      </div>
+      <div class="product-thumb" onclick="window.location='products.html'">
+        <div class="product-img cable-img"></div>
+        <h3>Cables &amp; Accessories</h3>
+        <p>AC/DC cables, ACDB, DCDB, earthing solutions</p>
+        <a href="products.html" class="btn-small">View Details →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how-it-works section">
+  <div class="container">
+    <h2 class="section-title">How Solar Works</h2>
+    <p class="section-subtitle">A complete solar system in 5 simple steps</p>
+    <div class="steps-container">
+      <div class="step">
+        <div class="step-number">1</div>
+        <div class="step-icon">🌞</div>
+        <h3>Sunlight Hits Panels</h3>
+        <p>Solar panels absorb sunlight and convert it to Direct Current (DC) electricity using photovoltaic silicon cells.</p>
+      </div>
+      <div class="step-arrow">→</div>
+      <div class="step">
+        <div class="step-number">2</div>
+        <div class="step-icon">🔌</div>
+        <h3>DC to AC Conversion</h3>
+        <p>The solar inverter converts DC power to Alternating Current (AC) suitable for home and business appliances.</p>
+      </div>
+      <div class="step-arrow">→</div>
+      <div class="step">
+        <div class="step-number">3</div>
+        <div class="step-icon">🏠</div>
+        <h3>Power Your Home</h3>
+        <p>The converted electricity powers all your appliances — lights, fans, ACs, computers — just like grid power.</p>
+      </div>
+      <div class="step-arrow">→</div>
+      <div class="step">
+        <div class="step-number">4</div>
+        <div class="step-icon">🔋</div>
+        <h3>Store Extra Power</h3>
+        <p>Surplus electricity is stored in battery systems for use at night or during low-sunlight periods.</p>
+      </div>
+      <div class="step-arrow">→</div>
+      <div class="step">
+        <div class="step-number">5</div>
+        <div class="step-icon">📊</div>
+        <h3>Monitor &amp; Export</h3>
+        <p>Excess power can be exported to the grid, and smart meters let you monitor your savings in real time.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials section bg-light">
+  <div class="container">
+    <h2 class="section-title">What Our Customers Say</h2>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <p>"Voltcon Solar installed a 5KW system at my home. My electricity bill went from ₹3,500 to just ₹200 per month. Excellent service and quality!"</p>
+        <div class="customer-info">
+          <div class="customer-avatar">RK</div>
+          <div>
+            <strong>Ramesh Kumar</strong>
+            <span>Nagpur, Maharashtra</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <p>"We installed a 50KW commercial solar system for our factory. The team was professional, the installation was clean and we are saving ₹40,000 per month!"</p>
+        <div class="customer-info">
+          <div class="customer-avatar">SP</div>
+          <div>
+            <strong>Sunita Patil</strong>
+            <span>Business Owner, Wardha</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <p>"The entire process from consultation to installation took only 7 days. Very happy with the panels and inverter quality. Highly recommend Voltcon Solar."</p>
+        <div class="customer-info">
+          <div class="customer-avatar">AS</div>
+          <div>
+            <strong>Arvind Sharma</strong>
+            <span>Amravati, Maharashtra</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA SECTION -->
+<section class="cta-section">
+  <div class="container">
+    <h2>Ready to Switch to Solar?</h2>
+    <p>Get a FREE site survey and custom solar quotation for your home or business.</p>
+    <div class="cta-buttons">
+      <a href="contact.html" class="btn btn-primary">Get Free Quote</a>
+      <a href="feedback.html" class="btn btn-outline-white">Give Feedback</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-col">
+      <h3>☀ Voltcon Solar</h3>
+      <p>Leading provider of solar energy solutions in Maharashtra. Committed to a cleaner, greener future.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="feedback.html">Feedback</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Products</h4>
+      <ul>
+        <li><a href="products.html">Solar Panels</a></li>
+        <li><a href="products.html">Inverters</a></li>
+        <li><a href="products.html">Mounting Structures</a></li>
+        <li><a href="products.html">AC/DC Cables</a></li>
+        <li><a href="products.html">ACDB / DCDB</a></li>
+        <li><a href="products.html">Lightning Arrestors</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact Us</h4>
+      <p>📍 Nagpur, Maharashtra, India</p>
+      <p>📞 +91 98765 43210</p>
+      <p>✉ info@voltconsolar.com</p>
+      <p>🌐 www.voltconsolar.com</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2024 Voltcon Solar. All rights reserved. | BCCA Project - RTM Nagpur University</p>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

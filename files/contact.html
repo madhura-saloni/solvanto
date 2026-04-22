@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us - Voltcon Solar</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="logo">
+      <span class="logo-sun">☀</span>
+      <span class="logo-text">Voltcon <span class="logo-solar">Solar</span></span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+      <li><a href="feedback.html">Feedback</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">&#9776;</div>
+  </div>
+</nav>
+
+<section class="page-hero">
+  <h1>Contact Us</h1>
+  <p>Get in touch for a free consultation, quotation, or any queries about solar energy solutions</p>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="contact-grid">
+
+      <!-- Contact Info -->
+      <div class="contact-info-card">
+        <h2>Get In Touch</h2>
+        <p>Our solar experts are ready to assist you. Fill the form or contact us directly through any of the following channels.</p>
+
+        <div class="contact-detail">
+          <div class="contact-detail-icon">📍</div>
+          <div>
+            <h4>Office Address</h4>
+            <p>Shop No. 12, Solar Plaza, Near MSEB Office,<br/>Dharampeth, Nagpur - 440010,<br/>Maharashtra, India</p>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="contact-detail-icon">📞</div>
+          <div>
+            <h4>Phone / WhatsApp</h4>
+            <p>+91 98765 43210</p>
+            <p>+91 91234 56789</p>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="contact-detail-icon">✉</div>
+          <div>
+            <h4>Email Address</h4>
+            <p>info@voltconsolar.com</p>
+            <p>support@voltconsolar.com</p>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="contact-detail-icon">🕐</div>
+          <div>
+            <h4>Business Hours</h4>
+            <p>Monday – Saturday: 9:00 AM – 6:00 PM</p>
+            <p>Sunday: 10:00 AM – 2:00 PM</p>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="contact-detail-icon">🌐</div>
+          <div>
+            <h4>Website</h4>
+            <p>www.voltconsolar.com</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="contact-form-box">
+        <h2>Send Us a Message</h2>
+        <form id="contactForm" onsubmit="handleContactForm(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name <span>*</span></label>
+              <input type="text" id="name" name="name" placeholder="Enter your full name" required />
+            </div>
+            <div class="form-group">
+              <label for="mobile">Mobile Number <span>*</span></label>
+              <input type="tel" id="mobile" name="mobile" placeholder="10-digit mobile number" maxlength="10" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email Address <span>*</span></label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="city">City / Location <span>*</span></label>
+              <input type="text" id="city" name="city" placeholder="Your city" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="service">Service Required</label>
+            <select id="service" name="service">
+              <option value="">-- Select a service --</option>
+              <option value="residential">Residential Solar Installation</option>
+              <option value="commercial">Commercial Solar Installation</option>
+              <option value="industrial">Industrial Solar EPC</option>
+              <option value="agriculture">Solar Irrigation Pump</option>
+              <option value="battery">Battery Storage System</option>
+              <option value="amc">Annual Maintenance Contract (AMC)</option>
+              <option value="subsidy">Subsidy / Net Metering Help</option>
+              <option value="other">Other Enquiry</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="capacity">System Capacity Required</label>
+              <select id="capacity" name="capacity">
+                <option value="">-- Select capacity --</option>
+                <option value="1-3">1 KW – 3 KW (Small Home)</option>
+                <option value="3-5">3 KW – 5 KW (Medium Home)</option>
+                <option value="5-10">5 KW – 10 KW (Large Home)</option>
+                <option value="10-50">10 KW – 50 KW (Commercial)</option>
+                <option value="50-100">50 KW – 100 KW (Industrial)</option>
+                <option value="100+">100 KW and above</option>
+                <option value="unsure">Not Sure – Need Advice</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="budget">Budget Range</label>
+              <select id="budget" name="budget">
+                <option value="">-- Select budget --</option>
+                <option value="50k-1l">₹50,000 – ₹1,00,000</option>
+                <option value="1-2l">₹1,00,000 – ₹2,00,000</option>
+                <option value="2-5l">₹2,00,000 – ₹5,00,000</option>
+                <option value="5-10l">₹5,00,000 – ₹10,00,000</option>
+                <option value="10l+">Above ₹10,00,000</option>
+                <option value="unsure">Not Sure</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Your Message <span>*</span></label>
+            <textarea id="message" name="message" placeholder="Tell us about your requirements, current electricity bill, rooftop area, or any specific questions..." required></textarea>
+          </div>
+
+          <button type="submit" class="form-submit">📩 Send Message &amp; Get Free Quote</button>
+          <div class="success-msg" id="contactSuccess">
+            ✅ Thank you! Your message has been sent successfully. Our team will contact you within 24 hours.
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- MAP PLACEHOLDER -->
+<section class="section bg-light">
+  <div class="container">
+    <h2 class="section-title">Find Us</h2>
+    <p class="section-subtitle">Visit our office in Nagpur, Maharashtra</p>
+    <div style="background: linear-gradient(135deg, #0f2027, #203a43); border-radius: 12px; height: 300px; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #fff; gap: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.2);">
+      <div style="font-size: 4rem;">📍</div>
+      <h3 style="font-size: 1.4rem; color: #f59e0b;">Voltcon Solar – Nagpur Office</h3>
+      <p style="color: #94a3b8; text-align: center;">Shop No. 12, Solar Plaza, Dharampeth, Nagpur – 440010, Maharashtra</p>
+      <p style="color: #64748b; font-size: 0.9rem;">Latitude: 21.1458° N | Longitude: 79.0882° E</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Frequently Asked Questions</h2>
+    <div class="cards-grid" style="max-width:900px; margin: 0 auto;">
+      <div class="card" style="text-align:left;">
+        <h3>❓ How much does a solar system cost?</h3>
+        <p>A typical 3KW residential system costs approximately ₹1.5–2 lakh after government subsidy. The exact cost depends on system size, panel brand, and site conditions.</p>
+      </div>
+      <div class="card" style="text-align:left;">
+        <h3>❓ How long is the installation process?</h3>
+        <p>Most residential installations are completed in 1–3 days. Commercial and industrial projects may take 1–4 weeks depending on the system size.</p>
+      </div>
+      <div class="card" style="text-align:left;">
+        <h3>❓ What government subsidies are available?</h3>
+        <p>Under PM Surya Ghar Yojana, residential customers can get subsidy of up to ₹78,000 for a 3KW system. We handle all subsidy paperwork for you.</p>
+      </div>
+      <div class="card" style="text-align:left;">
+        <h3>❓ What maintenance is required?</h3>
+        <p>Solar systems require minimal maintenance — mainly periodic panel cleaning (every 2–3 months) and annual inverter checks. We offer comprehensive AMC packages.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-col">
+      <h3>☀ Voltcon Solar</h3>
+      <p>Leading provider of solar energy solutions in Maharashtra.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="feedback.html">Feedback</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact Us</h4>
+      <p>📍 Nagpur, Maharashtra, India</p>
+      <p>📞 +91 98765 43210</p>
+      <p>✉ info@voltconsolar.com</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2024 Voltcon Solar. All rights reserved. | BCCA Project - RTM Nagpur University</p>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
